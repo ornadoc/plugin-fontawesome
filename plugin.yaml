@@ -1,0 +1,7 @@
+name: fontawesome
+version: 1.0.0
+description: "Font Awesome icons inline: :fa[star], :fa[regular heart], :fa[brands github] (Font Awesome Free 7.3.1, works offline and in PDFs)"
+inlines:
+  fa:
+    # init.js turns each label into a Font Awesome <i>, then the library draws it as SVG.
+    js: [init.js, fontawesome.min.js]
